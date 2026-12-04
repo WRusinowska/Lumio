@@ -129,13 +129,7 @@ function icon(name, size = 20) {
 function brand() {
     return (
         `<a class="brand" href="#/home" aria-label="Lumio — ${L('strona główna', 'home')}">` +
-        `<span class="brand-icon">` +
-        `<svg viewBox="1 7 54 55" aria-hidden="true"><defs><radialGradient id="lmGlow" cx=".5" cy=".5" r=".5"><stop stop-color="#ffe2c2" stop-opacity=".95"/><stop offset="1" stop-color="#ffe9d4" stop-opacity="0"/></radialGradient><linearGradient id="lmArc" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f5b07a"/><stop offset=".5" stop-color="#fac38f"/><stop offset="1" stop-color="#f3a970"/></linearGradient><linearGradient id="lmBulb" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffc590"/><stop offset=".6" stop-color="#f7a066"/><stop offset="1" stop-color="#f08f64" stop-opacity=".6"/></linearGradient><linearGradient id="lmLeafL" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#e3a6db"/><stop offset=".45" stop-color="#9b82e3"/><stop offset="1" stop-color="#4e55c9"/></linearGradient><linearGradient id="lmLeafR" x1="1" y1="0" x2=".15" y2="1"><stop stop-color="#5f68dd"/><stop offset=".5" stop-color="#8d84e8"/><stop offset="1" stop-color="#c9a2e2"/></linearGradient></defs><circle cx="28" cy="31" r="16" fill="url(#lmGlow)"/><path d="M9.4 29.5A18.8 18.8 0 1 1 46.6 29.5" fill="none" stroke="url(#lmArc)" stroke-width="1.7" stroke-linecap="round"/><path d="M28 18v6.4M21 23.6l3 3.9M35 23.6l-3 3.9" stroke="#f5b07a" stroke-width="1.7" stroke-linecap="round"/><path d="M28 47.5c-1.2-5.4-5.5-7-5.5-12.6a5.5 5.5 0 0 1 11 0c0 5.6-4.3 7.2-5.5 12.6Z" fill="url(#lmBulb)"/><path d="M3.7 29.4C5.1 44.3 12.8 54.4 26.8 59.5 24.6 45.2 16.9 35.1 3.7 29.4Z" fill="url(#lmLeafL)"/><path d="M52.3 29.4C50.9 44.3 43.2 54.4 29.2 59.5 31.4 45.2 39.1 35.1 52.3 29.4Z" fill="url(#lmLeafR)"/></svg>` +
-        `</span>` +
-        `<span aria-hidden="true">` +
-        `<span class="brand-name">Lum<span class="brand-i">ı</span>o</span>` +
-        `<span class="brand-tag">YOUR VOICE BRINGS CHANGE</span>` +
-        `</span>` +
+        `<img class="brand-logo" src="logo-lumio.webp" alt="Lumio — Your voice brings change" width="900" height="312" />` +
         `</a>`
     )
 }
