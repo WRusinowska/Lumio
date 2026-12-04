@@ -289,7 +289,7 @@ function home() {
         `</div>` +
         `</div>` +
         `<div class="hero-art">` +
-        `<img src="assets/lumio-hero.webp" alt="${L(
+        `<img src="lumio-hero.webp" alt="${L(
             'Przestrzenne, opalizujące logo Lumio — żarówka w szklanej kuli',
             'Iridescent 3D Lumio symbol — a lightbulb in a glass orb'
         )}" fetchpriority="high" />` +
@@ -298,7 +298,7 @@ function home() {
         `</section>` +
         `<div class="container feature-ribbon">${features.map(f => (
             `<a class="feature-card" href="#/${f[0]}">` +
-            `<img src="assets/${f[1]}.webp" alt="" loading="lazy"/>` +
+            `<img src="${f[1]}.webp" alt="" loading="lazy"/>` +
             `<div>` +
             `<h3>${L(f[2], f[3])}</h3>` +
             `<p>${L(f[4], f[5])}</p>` +
@@ -325,7 +325,7 @@ function home() {
             `<article class="step">` +
             `<div class="step-badge">${s[0]}</div>` +
             `<div class="step-picture">` +
-            `<img src="assets/${s[1]}.webp" alt="" loading="lazy"/>` +
+            `<img src="${s[1]}.webp" alt="" loading="lazy"/>` +
             `</div>` +
             `<h3>${L(s[2], s[3])}</h3>` +
             `<p>${L(s[4], s[5])}</p>` +
@@ -339,7 +339,7 @@ function home() {
         `<section class="section about-band">` +
         `<div class="container about-grid">` +
         `<div class="about-picture">` +
-        `<img src="assets/campus-concept.webp" alt="${L(
+        `<img src="campus-concept.webp" alt="${L(
             'Budynek Tulipan House WSB Merito wieczorem',
             'Tulipan House, WSB Merito building, in the evening'
         )}" loading="lazy"/>` +
@@ -404,7 +404,7 @@ function home() {
             'Describe what happened, anonymously or with contact details.'
         )}</p>` +
         `${heroButton('report', L('Wypełnij formularz', 'Open the form'), 'arrow', 'white')}` +
-        `<img src="assets/glass-shield.webp" alt="" loading="lazy" />` +
+        `<img src="glass-shield.webp" alt="" loading="lazy" />` +
         `</article>` +
         `<article class="action-tile tile-gold">` +
         `<div class="eyebrow">${L('Rozmowa i kontakt', 'Conversation and contact')}</div>` +
@@ -414,7 +414,7 @@ function home() {
             'Contact the project team or explore available support.'
         )}</p>` +
         `${heroButton('contact', L('Skontaktuj się z nami', 'Get in touch'), 'arrow', 'white')}` +
-        `<img src="assets/glass-heart.webp" alt="" loading="lazy" />` +
+        `<img src="glass-heart.webp" alt="" loading="lazy" />` +
         `</article>` +
         `</div>` +
         `<div class="extras-links">` +
@@ -1151,7 +1151,7 @@ function filteredCourses() {
 function courseCards() {
     return filteredCourses().map((c, i) => (
         `<article class="course-card">` +
-        `<img src="assets/${c[1]}.webp" alt="" loading="lazy"/>` +
+        `<img src="${c[1]}.webp" alt="" loading="lazy"/>` +
         `<div class="pill-row">` +
         `<span class="pill">${c[0] === 'student' ? L('Studenci', 'Students') : c[0] === 'faculty' ? L('Wykładowcy', 'Faculty') : L('Zespół zgłoszeń', 'Reviewers')}</span>` +
         `<span class="pill">${c[6]} min</span>` +
@@ -1258,7 +1258,7 @@ function about() {
         `<div class="container inner">` +
         `<div class="about-grid">` +
         `<div class="about-picture">` +
-        `<img src="assets/campus-concept.webp" alt="${L(
+        `<img src="campus-concept.webp" alt="${L(
             'Budynek Tulipan House WSB Merito wieczorem',
             'Tulipan House, WSB Merito building, in the evening'
         )}"/>` +
@@ -1684,7 +1684,7 @@ function courseModal(index) {
         `<span class="eyebrow">${L('Materiał edukacyjny · zapowiedź', 'Learning resource · preview')}</span>` +
         `<button class="btn btn-soft btn-sm" data-action="close-modal" aria-label="${L('Zamknij', 'Close')}">${icon('x', 16)}</button>` +
         `</div>` +
-        `<img src="assets/${c[1]}.webp" alt="" style="height:110px;width:115px;object-fit:cover;border-radius:18px;mix-blend-mode:multiply;margin-bottom:15px"/>` +
+        `<img src="${c[1]}.webp" alt="" style="height:110px;width:115px;object-fit:cover;border-radius:18px;mix-blend-mode:multiply;margin-bottom:15px"/>` +
         `<h2 id="course-modal-title">${L(c[2], c[3])}</h2>` +
         `<p>${L(c[4], c[5])}</p>` +
         `<div class="flow">` +
